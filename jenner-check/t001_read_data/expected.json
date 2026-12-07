@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-07T17:20:00Z",
+  "_captured_run_id": "r_e4f79d9aa54a4809849ca889dfce34c3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=milk.csv out=WORK.MILK",
+    "12 rows created in WORK.MILK from milk.csv.",
+    "NOTE: WORK.MILK data set was successfully created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

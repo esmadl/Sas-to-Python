@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* write a small sample of milk.csv where the script reads it */
+5          data _null_;
+6          file "milk.csv";
+7          put "pH,Temprature,Taste,Odor,Fat ,Turbidity,Colour
+";
+8          put "6.6,35,1,0,1,0,254
+";
+9          put "6.6,36,0,1,0,1,253
+";
+10         put "8.5,70,1,1,1,1,246
+";
+11         put "9.5,34,1,1,0,1,255
+";
+12         put "6.6,37,0,0,0,0,255
+";
+13         put "6.6,37,1,1,1,1,255
+";
+14         put "5.5,45,1,0,1,1,250
+";
+15         put "4.5,60,0,1,1,1,250
+";
+16         put "8.1,66,1,0,1,1,255
+";
+17         put "6.7,45,1,1,0,0,247
+";
+18         put "6.7,45,1,1,1,0,245
+";
+19         put "5.6,50,0,1,1,1,255
+";
+20         run;
+NOTE: DATA _null_
+
+NOTE: Writing to file 'milk.csv' (/tmp/work/r_e4f79d9aa54a4809849ca889dfce34c3/milk.csv)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         proc import
+23         datafile= "milk.csv"
+24         out= milk
+25         dbms= csv;
+26         run;
+NOTE: PROC IMPORT datafile=milk.csv out=WORK.MILK
+
+12 rows created in WORK.MILK from milk.csv.
+NOTE: WORK.MILK data set was successfully created.
+27

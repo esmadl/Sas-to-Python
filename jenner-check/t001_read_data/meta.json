@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_read_data",
+  "source_file": "read_data/read_data.sas",
+  "source_blob_sha": "80a08fd364c6096b8342cb79bad422236cd2f556",
+  "source_commit": "ff0fc149dae231c9d167287da65f800ea59b6e8a",
+  "notes": "PROC IMPORT of milk.csv; datafile path changed from the author's home directory to milk.csv, which the autoexec writes from a 12-row sample of data/milk.csv."
+}
